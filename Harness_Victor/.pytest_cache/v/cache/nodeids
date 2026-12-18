@@ -1,0 +1,15 @@
+[
+  "tests/test_a4_pipeline.py::test_build_uses_preceding_year_and_excludes_sale_day",
+  "tests/test_a5.py::test_address_normalization_supports_city_state_and_zip",
+  "tests/test_a5.py::test_good_request_returns_prediction_and_trace_metadata",
+  "tests/test_a5.py::test_http_endpoint_ambiguous_address_has_exact_error",
+  "tests/test_a5.py::test_http_endpoint_good_request",
+  "tests/test_a5.py::test_http_endpoint_problem_requests[body0-404]",
+  "tests/test_a5.py::test_http_endpoint_problem_requests[body1-422]",
+  "tests/test_a5.py::test_import_file_rerun_replaces_outputs_without_duplicates",
+  "tests/test_a5.py::test_import_is_idempotent_by_bbl",
+  "tests/test_a5.py::test_import_rejects_bad_contract_record",
+  "tests/test_a5.py::test_invalid_date_is_rejected_by_request_model",
+  "tests/test_a5.py::test_not_found_and_ambiguous_are_explicit",
+  "tests/test_a5.py::test_saved_a4_example_feature_parity_when_handoff_exists"
+]

@@ -1,0 +1,53 @@
+{
+  "eligible_sales_2024_before_join": 7651,
+  "eligible_sales_2025_before_join": 7918,
+  "joined_eligible_2025_with_valid_pluto_zip": 7908,
+  "eligible_joined_2024_comparison_pool": 7651,
+  "labeled_2025": 7894,
+  "jan_jun_rows": 3750,
+  "jan_jun_positive_share": 0.5413333333333333,
+  "jul_dec_rows": 4144,
+  "jul_dec_positive_share": 0.5308880308880309,
+  "excluded_2025_no_pluto_or_invalid_zip": 10,
+  "excluded_2025_fewer_than_20_comparables": 14,
+  "expected_reference": {
+    "joined_2025_eligible": 7908,
+    "labeled_2025": 7894,
+    "jan_jun_rows": 3750,
+    "jan_jun_positive_share": 0.541,
+    "jul_dec_rows": 4144,
+    "jul_dec_positive_share": 0.531
+  },
+  "reference_check": {
+    "joined_2025_eligible": {
+      "actual": 7908,
+      "expected": 7908,
+      "match": true
+    },
+    "labeled_2025": {
+      "actual": 7894,
+      "expected": 7894,
+      "match": true
+    },
+    "jan_jun_rows": {
+      "actual": 3750,
+      "expected": 3750,
+      "match": true
+    },
+    "jan_jun_positive_share_rounded_3dp": {
+      "actual": 0.541,
+      "expected": 0.541,
+      "match": true
+    },
+    "jul_dec_rows": {
+      "actual": 4144,
+      "expected": 4144,
+      "match": true
+    },
+    "jul_dec_positive_share_rounded_3dp": {
+      "actual": 0.531,
+      "expected": 0.531,
+      "match": true
+    }
+  }
+}
